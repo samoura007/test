@@ -1,0 +1,5 @@
+/home/samoura/set6/new/build/CMakeFiles/QtGraphicsGame.dir
+/home/samoura/set6/new/build/CMakeFiles/edit_cache.dir
+/home/samoura/set6/new/build/CMakeFiles/rebuild_cache.dir
+/home/samoura/set6/new/build/CMakeFiles/QtGraphicsGame_autogen_timestamp_deps.dir
+/home/samoura/set6/new/build/CMakeFiles/QtGraphicsGame_autogen.dir

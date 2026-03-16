@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+4d91c7298fef1dcbbe828ea4d6390de7 CMakeFiles/QtGraphicsGame_autogen
+4d91c7298fef1dcbbe828ea4d6390de7 CMakeFiles/QtGraphicsGame_autogen_timestamp_deps
+51d7cdb5a45bc062e7018319e868e29b QtGraphicsGame_autogen/timestamp
